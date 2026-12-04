@@ -1,0 +1,189 @@
+rule-providers:
+  tailscale:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/tailscale.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/network/tailscale.list
+  fast:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/fast.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/services/fast.list
+  dytt:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/dytt.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/media/dytt.list
+  linkedin:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/linkedin.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/services/linkedin.list
+  claude:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/claude.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/ai/claude.list
+  openai:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/openai.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/ai/openai.list
+  siri-ai:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/siri-ai.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/ai/siri-ai.list
+  us-streaming:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/us-streaming.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/media/us-streaming.list
+  meta-ai:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/meta-ai.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/ai/meta-ai.list
+  auto-select:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/auto-select.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/services/auto-select.list
+  direct-ip:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/direct-ip.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/network/direct-ip.list
+  direct-0037:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-0037.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/direct-0037.list
+  reject-0103:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/reject-0103.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/reject-0103.list
+  app-filter-0692:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/app-filter-0692.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/app-filter-0692.list
+  google-fcm-1707:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/google-fcm-1707.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/google-fcm-1707.list
+  direct-1742:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-1742.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/direct-1742.list
+  microsoft-1787:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/microsoft-1787.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/microsoft-1787.list
+  apple-1866:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/apple-1866.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/apple-1866.list
+  telegram-1902:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/telegram-1902.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/telegram-1902.list
+  ai-services-1915:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/ai-services-1915.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/ai-services-1915.list
+  foreign-media-1960:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/foreign-media-1960.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/foreign-media-1960.list
+  proxy-2310:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/proxy-2310.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/proxy-2310.list
+  direct-2729:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-2729.list
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/profile/direct-2729.list
+
+rules:
+  - "RULE-SET,tailscale,DIRECT"
+  - "RULE-SET,fast,🇨🇳 台湾节点"
+  - "RULE-SET,dytt,🎯 全球直连"
+  - "RULE-SET,linkedin,♻️ 自动选择"
+  - "RULE-SET,claude,🇸🇬 Claude节点"
+  - "RULE-SET,openai,🇸🇬 ChatGPT节点"
+  - "RULE-SET,siri-ai,🇸🇬 ChatGPT节点"
+  - "RULE-SET,us-streaming,🇺🇸 美国节点"
+  - "RULE-SET,meta-ai,🇺🇸 美国节点"
+  - "RULE-SET,auto-select,♻️ 自动选择"
+  - "RULE-SET,direct-ip,DIRECT"
+  - "RULE-SET,direct-0037,🎯 全球直连"
+  - "RULE-SET,reject-0103,🛑 全球拦截"
+  - "RULE-SET,app-filter-0692,🍃 应用净化"
+  - "RULE-SET,google-fcm-1707,📢 谷歌FCM"
+  - "RULE-SET,direct-1742,🎯 全球直连"
+  - "RULE-SET,microsoft-1787,Ⓜ️ 微软服务"
+  - "RULE-SET,apple-1866,🍎 苹果服务"
+  - "RULE-SET,telegram-1902,📲 电报信息"
+  - "RULE-SET,ai-services-1915,💬 Ai平台"
+  - "RULE-SET,foreign-media-1960,🌍 国外媒体"
+  - "RULE-SET,proxy-2310,🚀 节点选择"
+  - "RULE-SET,direct-2729,🎯 全球直连"
+  - "GEOIP,CN,🎯 全球直连,no-resolve"
+  - "MATCH,🐟 漏网之鱼"
