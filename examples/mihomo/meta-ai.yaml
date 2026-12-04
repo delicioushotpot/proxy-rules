@@ -1,0 +1,12 @@
+# 合并到现有配置，RULE-SET 放在原 Meta AI 规则段的位置。
+rule-providers:
+  meta-ai:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/meta-ai.list
+    path: ./rule_provider/meta-ai.list
+    interval: 86400
+
+rules:
+  - "RULE-SET,meta-ai,美国🇺🇸"
