@@ -1,0 +1,4 @@
+payload:
+  - IP-CIDR,34.150.82.38/32,no-resolve
+  - IP-CIDR,34.150.28.181/32,no-resolve
+  - IP-CIDR,34.146.92.120/32,no-resolve

@@ -3,9 +3,9 @@ rule-providers:
   meta-ai:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/meta-ai.list
-    path: ./rule_provider/meta-ai.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/meta-ai.yaml
+    path: ./rule_provider/meta-ai.yaml
     interval: 86400
 
 rules:

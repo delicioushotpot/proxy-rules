@@ -2,164 +2,171 @@ rule-providers:
   tailscale:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/tailscale.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/tailscale.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/network/tailscale.list
+    path: ./rule_provider/proxy-rules/rules/network/tailscale.yaml
   fast:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/fast.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/fast.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/services/fast.list
+    path: ./rule_provider/proxy-rules/rules/services/fast.yaml
   dytt:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/dytt.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/dytt.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/media/dytt.list
+    path: ./rule_provider/proxy-rules/rules/media/dytt.yaml
   linkedin:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/linkedin.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/linkedin.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/services/linkedin.list
+    path: ./rule_provider/proxy-rules/rules/services/linkedin.yaml
   claude:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/claude.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/claude.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/ai/claude.list
+    path: ./rule_provider/proxy-rules/rules/ai/claude.yaml
   openai:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/openai.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/openai.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/ai/openai.list
+    path: ./rule_provider/proxy-rules/rules/ai/openai.yaml
   siri-ai:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/siri-ai.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/siri-ai.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/ai/siri-ai.list
+    path: ./rule_provider/proxy-rules/rules/ai/siri-ai.yaml
+  antigravity:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/antigravity.yaml
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/ai/antigravity.yaml
   us-streaming:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/us-streaming.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/us-streaming.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/media/us-streaming.list
+    path: ./rule_provider/proxy-rules/rules/media/us-streaming.yaml
   meta-ai:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/meta-ai.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/meta-ai.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/ai/meta-ai.list
+    path: ./rule_provider/proxy-rules/rules/ai/meta-ai.yaml
   auto-select:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/auto-select.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/auto-select.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/services/auto-select.list
+    path: ./rule_provider/proxy-rules/rules/services/auto-select.yaml
   direct-ip:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/direct-ip.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/direct-ip.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/network/direct-ip.list
+    path: ./rule_provider/proxy-rules/rules/network/direct-ip.yaml
   direct-0037:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-0037.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-0037.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/direct-0037.list
+    path: ./rule_provider/proxy-rules/rules/profile/direct-0037.yaml
   reject-0103:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/reject-0103.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/reject-0103.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/reject-0103.list
+    path: ./rule_provider/proxy-rules/rules/profile/reject-0103.yaml
   app-filter-0692:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/app-filter-0692.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/app-filter-0692.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/app-filter-0692.list
+    path: ./rule_provider/proxy-rules/rules/profile/app-filter-0692.yaml
   google-fcm-1707:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/google-fcm-1707.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/google-fcm-1707.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/google-fcm-1707.list
+    path: ./rule_provider/proxy-rules/rules/profile/google-fcm-1707.yaml
   direct-1742:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-1742.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-1742.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/direct-1742.list
+    path: ./rule_provider/proxy-rules/rules/profile/direct-1742.yaml
   microsoft-1787:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/microsoft-1787.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/microsoft-1787.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/microsoft-1787.list
+    path: ./rule_provider/proxy-rules/rules/profile/microsoft-1787.yaml
   apple-1866:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/apple-1866.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/apple-1866.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/apple-1866.list
+    path: ./rule_provider/proxy-rules/rules/profile/apple-1866.yaml
   telegram-1902:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/telegram-1902.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/telegram-1902.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/telegram-1902.list
+    path: ./rule_provider/proxy-rules/rules/profile/telegram-1902.yaml
   ai-services-1915:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/ai-services-1915.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/ai-services-1915.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/ai-services-1915.list
+    path: ./rule_provider/proxy-rules/rules/profile/ai-services-1915.yaml
   foreign-media-1960:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/foreign-media-1960.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/foreign-media-1960.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/foreign-media-1960.list
+    path: ./rule_provider/proxy-rules/rules/profile/foreign-media-1960.yaml
   proxy-2310:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/proxy-2310.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/proxy-2310.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/proxy-2310.list
+    path: ./rule_provider/proxy-rules/rules/profile/proxy-2310.yaml
   direct-2729:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-2729.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-2729.yaml
     interval: 86400
-    path: ./rule_provider/proxy-rules/rules/profile/direct-2729.list
+    path: ./rule_provider/proxy-rules/rules/profile/direct-2729.yaml
 
 rules:
   - "RULE-SET,tailscale,DIRECT"
@@ -169,6 +176,7 @@ rules:
   - "RULE-SET,claude,🇸🇬 Claude节点"
   - "RULE-SET,openai,🇸🇬 ChatGPT节点"
   - "RULE-SET,siri-ai,🇸🇬 ChatGPT节点"
+  - "RULE-SET,antigravity,🇺🇸 美国节点"
   - "RULE-SET,us-streaming,🇺🇸 美国节点"
   - "RULE-SET,meta-ai,🇺🇸 美国节点"
   - "RULE-SET,auto-select,♻️ 自动选择"

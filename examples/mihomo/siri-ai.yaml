@@ -3,9 +3,9 @@ rule-providers:
   siri-ai:
     type: http
     behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/siri-ai.list
-    path: ./rule_provider/siri-ai.list
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/siri-ai.yaml
+    path: ./rule_provider/siri-ai.yaml
     interval: 86400
 
 rules:

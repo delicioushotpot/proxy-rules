@@ -1,0 +1,48 @@
+payload:
+  # Antigravity 专有关键词兜底（覆盖 *.antigravity.google、unleash 及 Cloud Run 自动更新服务）
+  - DOMAIN-KEYWORD,antigravity
+
+  # 官网、特性开关与自动更新
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN,antigravity-unleash.goog
+  - DOMAIN,jetski-unleash.goog
+  - DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+
+  # 核心控制面与消费端 / 灰度 / Sandbox 后端
+  - DOMAIN-KEYWORD,cloudcode-pa
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+  - DOMAIN,autopush-cloudcode-pa.sandbox.googleapis.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,cloudaicompanion.googleapis.com
+
+  # 企业 / Workspace 编排与 Vertex AI / Gemini 模型推理
+  - DOMAIN-KEYWORD,businessaicode
+  - DOMAIN,businessaicode.googleapis.com
+  - DOMAIN,businessaicode.us.rep.googleapis.com
+  - DOMAIN,businessaicode.eu.rep.googleapis.com
+  - DOMAIN,businessaicode.mtls.googleapis.com
+  - DOMAIN,aiplatform.googleapis.com
+  - DOMAIN-KEYWORD,-aiplatform.googleapis.com
+  - DOMAIN,aiplatform.us.rep.googleapis.com
+  - DOMAIN,aiplatform.eu.rep.googleapis.com
+  - DOMAIN,generativelanguage.googleapis.com
+
+  # 遥测与扩展市场
+  - DOMAIN,firebaselog-pa.googleapis.com
+  - DOMAIN,feedback-pa.googleapis.com
+  - DOMAIN-SUFFIX,open-vsx.org
+
+  # --- 以下为 Google 共享基础域名 ---
+  # 若「节点选择」为香港等不支持地区、导致登录/下载异常或 IP 归属不一致，可取消注释：
+  # - DOMAIN,oauth2.googleapis.com
+  # - DOMAIN,accounts.google.com
+  # - DOMAIN,auth.cloud.google.com
+  # - DOMAIN,sts.googleapis.com
+  # - DOMAIN,cloudresourcemanager.googleapis.com
+  # - DOMAIN,edgedl.me.gvt1.com
+  # - DOMAIN,redirector.gvt1.com
+  # - DOMAIN,storage.googleapis.com
+  # - DOMAIN,play.googleapis.com

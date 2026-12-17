@@ -1,0 +1,12 @@
+# 合并到现有配置，RULE-SET 放在顶部 AI 规则段（位于通用 Google / proxy 规则之前）。
+rule-providers:
+  antigravity:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/antigravity.yaml
+    path: ./rule_provider/antigravity.yaml
+    interval: 86400
+
+rules:
+  - "RULE-SET,antigravity,🇺🇸 美国节点"
