@@ -35,6 +35,10 @@ payload:
   - DOMAIN,feedback-pa.googleapis.com
   - DOMAIN-SUFFIX,open-vsx.org
 
+  #
+  - DOMAIN-KEYWORD,jetski
+  - DOMAIN-KEYWORD,cloudaicompanion
+
   # --- 以下为 Google 共享基础域名 ---
   # 若「节点选择」为香港等不支持地区、导致登录/下载异常或 IP 归属不一致，可取消注释：
   # - DOMAIN,oauth2.googleapis.com
