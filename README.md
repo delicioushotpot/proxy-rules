@@ -1,6 +1,6 @@
 # OpenClash 分流规则集
 
-24 个 classical / yaml 规则集共 3,615 条（主规则末尾另有 GEOIP 和 MATCH），另有独立的国内分流规则集（`Domestic.yaml` / `Domestic-IPs.yaml`）。整套使用时，将[完整 Mihomo 分流配置](mihomo.yaml)中的 provider 合并到现有配置，并按其中的 rules 顺序引用。策略组需在客户端中存在；规则文件每 24 小时刷新。单独订阅时，复制表中对应的 Raw 链接。
+24 个 classical / yaml 规则集共 3,614 条（主规则末尾另有 GEOIP 和 MATCH），另有独立的国内分流规则集（`Domestic.yaml` / `Domestic-IPs.yaml`）。整套使用时，将[完整 Mihomo 分流配置](mihomo.yaml)中的 provider 合并到现有配置，并按其中的 rules 顺序引用。策略组需在客户端中存在；规则文件每 24 小时刷新。单独订阅时，复制表中对应的 Raw 链接。
 
 | 原顺序 | 规则集 | 条数 | 策略 | 订阅 |
 |---|---|---:|---|---|
@@ -10,7 +10,7 @@
 | 6–6 | [linkedin](rules/services/linkedin.yaml) | 1 | ♻️ 自动选择 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/linkedin.yaml) |
 | 7–8 | [claude](rules/ai/claude.yaml) | 24 | 🇸🇬 Claude节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/claude.yaml) |
 | 9–10 | [openai](rules/ai/openai.yaml) | 3 | 🇸🇬 ChatGPT节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/openai.yaml) |
-| 11–18 | [siri-ai](rules/ai/siri-ai.yaml) | 27 | 🇸🇬 ChatGPT节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/siri-ai.yaml) |
+| 11–18 | [siri-ai](rules/ai/siri-ai.yaml) | 26 | 🇸🇬 ChatGPT节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/siri-ai.yaml) |
 | 新增 | [antigravity](rules/ai/antigravity.yaml) | 28 | 🇺🇸 美国节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/antigravity.yaml) |
 | 19–21 | [us-streaming](rules/media/us-streaming.yaml) | 3 | 🇺🇸 美国节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/us-streaming.yaml) |
 | 22–27 | [meta-ai](rules/ai/meta-ai.yaml) | 6 | 🇺🇸 美国节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/meta-ai.yaml) |
