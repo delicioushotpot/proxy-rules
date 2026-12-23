@@ -13,7 +13,6 @@ payload:
   # AppleFlow / Apple-PCC.yaml
   - DOMAIN,gspe1-ssl.ls.apple.com
   - DOMAIN,gs-loc-cn.apple.com
-  - DOMAIN,bag.itunes.apple.com
   - DOMAIN-SUFFIX,smp-device-content.apple.com
   - DOMAIN-SUFFIX,issuer.apple.com
   - DOMAIN-SUFFIX,ropes.apple.com
