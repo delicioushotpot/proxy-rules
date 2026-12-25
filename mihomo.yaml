@@ -6,6 +6,13 @@ rule-providers:
     url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/tailscale.yaml
     interval: 86400
     path: ./rule_provider/proxy-rules/rules/network/tailscale.yaml
+  tailscale-udp:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/tailscale-udp.yaml
+    interval: 86400
+    path: ./rule_provider/proxy-rules/rules/network/tailscale-udp.yaml
   fast:
     type: http
     behavior: classical

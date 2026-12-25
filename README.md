@@ -1,17 +1,20 @@
 # OpenClash 分流规则集
 
-24 个 classical / yaml 规则集共 3,596 条（主规则末尾另有 GEOIP 和 MATCH），另有独立的国内分流规则集（`Domestic.yaml` / `Domestic-IPs.yaml`）。整套使用时，将[完整 Mihomo 分流配置](mihomo.yaml)中的 provider 合并到现有配置，并按其中的 rules 顺序引用。策略组需在客户端中存在；规则文件每 24 小时刷新。单独订阅时，复制表中对应的 Raw 链接。
+[完整 Mihomo 分流配置](mihomo.yaml) 定义了 25 个 classical / yaml 规则集，共 3,600 条规则。默认引用其中 24 个规则集（3,598 条），末尾另有 GEOIP 和 MATCH。其余 2 条用于可选的 [Tailscale UDP 直连](#tailscale-udp-直连)，仅在本地按设备启用。独立的国内分流规则集（`Domestic.yaml` / `Domestic-IPs.yaml`）另计。
+
+整套使用时，将 `rule-providers` 合并到现有配置，并按 `rules` 中的顺序引用。策略组需在客户端中存在。规则文件每 24 小时刷新。单独订阅时，复制表中对应的 Raw 链接。
 
 | 原顺序 | 规则集 | 条数 | 策略 | 订阅 |
 |---|---|---:|---|---|
 | 1–3 | [tailscale](rules/network/tailscale.yaml) | 3 | DIRECT | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/tailscale.yaml) |
+| 可选 | [tailscale-udp](rules/network/tailscale-udp.yaml) | 2 | 本地按设备启用 DIRECT | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/network/tailscale-udp.yaml) |
 | 4–4 | [fast](rules/services/fast.yaml) | 1 | 🇨🇳 台湾节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/fast.yaml) |
 | 5–5 | [dytt](rules/media/dytt.yaml) | 1 | 🎯 全球直连 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/dytt.yaml) |
 | 6–6 | [linkedin](rules/services/linkedin.yaml) | 1 | ♻️ 自动选择 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/linkedin.yaml) |
 | 7–8 | [claude](rules/ai/claude.yaml) | 24 | 🇸🇬 Claude节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/claude.yaml) |
 | 9–10 | [openai](rules/ai/openai.yaml) | 3 | 🇸🇬 ChatGPT节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/openai.yaml) |
 | 11–18 | [siri-ai](rules/ai/siri-ai.yaml) | 10 | 🇸🇬 ChatGPT节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/siri-ai.yaml) |
-| 新增 | [antigravity](rules/ai/antigravity.yaml) | 26 | 🇺🇸 美国节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/antigravity.yaml) |
+| 新增 | [antigravity](rules/ai/antigravity.yaml) | 28 | 🇺🇸 美国节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/antigravity.yaml) |
 | 19–21 | [us-streaming](rules/media/us-streaming.yaml) | 3 | 🇺🇸 美国节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/media/us-streaming.yaml) |
 | 22–27 | [meta-ai](rules/ai/meta-ai.yaml) | 6 | 🇺🇸 美国节点 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/ai/meta-ai.yaml) |
 | 30 | [auto-select](rules/services/auto-select.yaml) | 1 | ♻️ 自动选择 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/services/auto-select.yaml) |
@@ -28,6 +31,18 @@
 | 1960–2309 | [foreign-media-1960](rules/profile/foreign-media-1960.yaml) | 350 | 🌍 国外媒体 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/foreign-media-1960.yaml) |
 | 2310–2728 | [proxy-2310](rules/profile/proxy-2310.yaml) | 419 | 🚀 节点选择 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/proxy-2310.yaml) |
 | 2729–3550 | [direct-2729](rules/profile/direct-2729.yaml) | 822 | 🎯 全球直连 | [Raw](https://raw.githubusercontent.com/delicioushotpot/proxy-rules/main/rules/profile/direct-2729.yaml) |
+
+## Tailscale UDP 直连
+
+`tailscale-udp` 匹配源端口为 `41641` 或目标端口为 `3478` 的 UDP 流量。其他应用也可能使用这些端口，因此默认配置只声明 provider，不对全网启用直连。
+
+要为单台设备启用，请确认本地配置已包含 `tailscale-udp` provider。将下面的 `192.0.2.10` 换成目标设备的固定局域网 IPv4 地址，保留 `/32`。把这一行插入本地 `rules` 中已有的 `RULE-SET,tailscale,DIRECT` 之后、其他代理规则之前。
+
+```yaml
+  - "AND,((SRC-IP-CIDR,192.0.2.10/32),(RULE-SET,tailscale-udp)),DIRECT"
+```
+
+停用时只需移除这行本地规则，原有 `tailscale` 分流保持不变。
 
 ## 单项导入示例
 

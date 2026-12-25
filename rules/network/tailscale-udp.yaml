@@ -1,0 +1,4 @@
+# Optional port matches. Scope the RULE-SET reference to one LAN client.
+payload:
+  - "AND,((NETWORK,UDP),(SRC-PORT,41641))"
+  - "AND,((NETWORK,UDP),(DST-PORT,3478))"
